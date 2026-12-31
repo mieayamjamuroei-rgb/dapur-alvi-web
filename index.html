@@ -566,9 +566,9 @@
     /* Pricing */
     .price-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: 1fr;
       gap: 22px;
-      max-width: 860px;
+      max-width: 520px;
       margin: 0 auto;
       align-items: stretch;
     }
@@ -1003,49 +1003,28 @@
     <section id="harga" class="block">
       <div class="container">
         <div class="sec-head">
-          <h2>Pilih Paket Jual Putus</h2>
+          <h2>Harga Jual Putus — Satu Paket Lengkap</h2>
           <p>Sekali bayar di awal, file langsung dikirim dan bebas Anda gunakan selamanya tanpa biaya bulanan.</p>
         </div>
 
         <div class="price-grid">
-          <!-- Tier 1 -->
-          <div class="price-card">
-            <div class="price-tag">Untuk Pemilik Usaha</div>
-            <h3>Paket Mandiri (UMKM)</h3>
-            <p class="price-desc">Cocok untuk Anda yang ingin membuat dan mengelola katalog toko sendiri.</p>
+          <div class="price-card featured">
+            <div class="price-tag">Paket Lengkap &bull; Jual Putus</div>
+            <h3>Semua Fitur Sudah Termasuk</h3>
+            <p class="price-desc">Cocok untuk pemilik usaha (UMKM) maupun jasa pembuatan katalog terima beres.</p>
             <div class="price-amount">
-              <span class="price-now" id="priceBasicNow">Rp 149.000</span>
-              <span class="price-strike" id="priceBasicOld">Rp 299.000</span>
+              <span class="price-now" id="priceNow">Rp 97.000</span>
             </div>
-            <div class="price-note">Sekali bayar &bull; tanpa biaya bulanan</div>
+            <div class="price-note">Sekali bayar &bull; tanpa biaya bulanan &bull; tanpa watermark</div>
             <ul class="price-features">
               <li><span class="dot-ok">&#10003;</span><span>File builder offline <strong>katalog-wa-builder.html</strong></span></li>
-              <li><span class="dot-ok">&#10003;</span><span>Template Excel/CSV impor produk massal</span></li>
-              <li><span class="dot-ok">&#10003;</span><span>Fitur keranjang WA, varian, promo/voucher, dark mode &amp; cetak PDF A4</span></li>
+              <li><span class="dot-ok">&#10003;</span><span>Keranjang WA, varian, kode promo/voucher, dark mode &amp; cetak PDF A4</span></li>
+              <li><span class="dot-ok">&#10003;</span><span>Template Excel/CSV impor produk massal &amp; backup JSON</span></li>
+              <li><span class="dot-ok">&#10003;</span><span>100% <em>white-label</em> (merk dagang Anda sendiri) &amp; bebas banyak proyek</span></li>
               <li><span class="dot-ok">&#10003;</span><span>Panduan lengkap cara online-kan katalog secara gratis</span></li>
-              <li><span class="dot-ok">&#10003;</span><span>100% tanpa watermark (merk dagang Anda sendiri)</span></li>
             </ul>
-            <button type="button" id="buyBasicBtn" class="btn btn-outline btn-lg">Pesan Paket Mandiri</button>
-          </div>
-
-          <!-- Tier 2 -->
-          <div class="price-card featured">
-            <div class="price-tag">Paling Populer &bull; Peluang Cuan</div>
-            <h3>Paket Agensi / Jasa</h3>
-            <p class="price-desc">Bebas pakai untuk melayani banyak klien jasa pembuatan katalog terima beres.</p>
-            <div class="price-amount">
-              <span class="price-now" id="priceAgencyNow">Rp 299.000</span>
-              <span class="price-strike" id="priceAgencyOld">Rp 599.000</span>
-            </div>
-            <div class="price-note">Sekali bayar &bull; hak pakai komersial untuk klien</div>
-            <ul class="price-features">
-              <li><span class="dot-ok">&#10003;</span><span>Semua isi <strong>Paket Mandiri (UMKM)</strong></span></li>
-              <li><span class="dot-ok">&#10003;</span><span>Bebas kelola proyek &amp; ekspor katalog untuk banyak klien</span></li>
-              <li><span class="dot-ok">&#10003;</span><span>Bonus file <strong>Landing Page promosi</strong> ini untuk jualan</span></li>
-              <li><span class="dot-ok">&#10003;</span><span>Bebas ganti nama brand &amp; footer kredit agensi Anda</span></li>
-              <li><span class="dot-ok">&#10003;</span><span>Cukup 1–2 klien jasa saja sudah balik modal</span></li>
-            </ul>
-            <button type="button" id="buyAgencyBtn" class="btn btn-white btn-lg">Pesan Paket Agensi</button>
+            <button type="button" id="buyBtn" class="btn btn-white btn-lg">Pesan via WhatsApp Sekarang &rarr;</button>
+            <div style="text-align:center;margin-top:12px;font-size:12.5px;color:#b7c8bf;">WhatsApp: <strong id="waDisplay" style="color:#fff;">0817153163</strong></div>
           </div>
         </div>
       </div>
@@ -1128,24 +1107,18 @@
        * ===================================================================== */
       const CONFIG = {
         brandName: 'Dapur Alvi',
-        whatsappNumber: '6281234567890', // Format internasional tanpa + (misal 6281234567890)
+        whatsappNumber: '62817153163', // 0817153163 (format internasional tanpa +)
         // Kosongkan checkoutUrl jika ingin langsung diarahkan ke WhatsApp Anda
-        checkoutUrlBasic: '',  // Contoh: 'https://lynk.id/tokoanda/katalog-mandiri'
-        checkoutUrlAgency: '', // Contoh: 'https://lynk.id/tokoanda/katalog-agensi'
-        priceBasicNow: 'Rp 149.000',
-        priceBasicOld: 'Rp 299.000',
-        priceAgencyNow: 'Rp 299.000',
-        priceAgencyOld: 'Rp 599.000'
+        checkoutUrl: '', // Contoh: 'https://lynk.id/tokoanda/dapur-alvi'
+        priceNow: 'Rp 97.000'
       };
 
       /* ---------------- Sync Brand & Prices ---------------- */
       document.title = CONFIG.brandName + ' — Builder Katalog Online & Checkout WhatsApp';
       document.getElementById('navBrandName').textContent = CONFIG.brandName;
       document.querySelectorAll('.jsBrand').forEach(el => { el.textContent = CONFIG.brandName; });
-      document.getElementById('priceBasicNow').textContent = CONFIG.priceBasicNow;
-      document.getElementById('priceBasicOld').textContent = CONFIG.priceBasicOld;
-      document.getElementById('priceAgencyNow').textContent = CONFIG.priceAgencyNow;
-      document.getElementById('priceAgencyOld').textContent = CONFIG.priceAgencyOld;
+      document.getElementById('priceNow').textContent = CONFIG.priceNow;
+      document.getElementById('waDisplay').textContent = CONFIG.whatsappNumber.replace(/^62/, '0');
       document.getElementById('yearNow').textContent = new Date().getFullYear();
 
       const toastEl = document.getElementById('toast');
@@ -1156,25 +1129,19 @@
         toastEl._t = setTimeout(() => { toastEl.style.display = 'none'; }, 2400);
       }
 
-      /* ---------------- Checkout Buttons ---------------- */
-      function openOrder(planLabel, priceText, customUrl) {
-        if (customUrl && /^https?:\/\//i.test(customUrl)) {
-          window.open(customUrl, '_blank', 'noopener,noreferrer');
+      /* ---------------- Checkout Button ---------------- */
+      document.getElementById('buyBtn').addEventListener('click', () => {
+        if (CONFIG.checkoutUrl && /^https?:\/\//i.test(CONFIG.checkoutUrl)) {
+          window.open(CONFIG.checkoutUrl, '_blank', 'noopener,noreferrer');
           return;
         }
         const digits = String(CONFIG.whatsappNumber || '').replace(/\D+/g, '');
-        if (!digits || digits === '6281234567890') {
-          showToast('Edit nomor WhatsApp Anda di CONFIG pada file HTML ini.');
+        if (!digits) {
+          showToast('Nomor WhatsApp belum diatur.');
+          return;
         }
-        const msg = 'Halo, saya tertarik membeli ' + CONFIG.brandName + ' — ' + planLabel + ' (' + priceText + ', sekali bayar). Mohon info cara pemesanannya.';
+        const msg = 'Halo, saya tertarik membeli paket ' + CONFIG.brandName + ' (' + CONFIG.priceNow + ', sekali bayar). Mohon info cara pemesanannya.';
         window.open('https://wa.me/' + digits + '?text=' + encodeURIComponent(msg), '_blank', 'noopener,noreferrer');
-      }
-
-      document.getElementById('buyBasicBtn').addEventListener('click', () => {
-        openOrder('Paket Mandiri (UMKM)', CONFIG.priceBasicNow, CONFIG.checkoutUrlBasic);
-      });
-      document.getElementById('buyAgencyBtn').addEventListener('click', () => {
-        openOrder('Paket Agensi / Jasa', CONFIG.priceAgencyNow, CONFIG.checkoutUrlAgency);
       });
 
       /* ---------------- Hero Interactive Demo ---------------- */
