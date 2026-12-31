@@ -1,0 +1,1251 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dapur Alvi — Aplikasi pembuat katalog online tanpa coding dengan keranjang belanja, kode promo/voucher, dan checkout langsung ke WhatsApp. Sekali bayar, tanpa langganan bulanan." />
+  <meta property="og:title" content="Dapur Alvi — Punya Katalog Online Sendiri, Sekali Bayar Tanpa Langganan" />
+  <meta property="og:description" content="Cukup isi merk dagang, produk & harga lewat form. Langsung unduh file katalog online siap order WhatsApp. 100% white-label & nol biaya server." />
+  <link rel="icon" type="image/jpeg" href="data:image/jpeg;base64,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" />
+  <title>Dapur Alvi — Builder Katalog Online &amp; Checkout WhatsApp (Jual Putus)</title>
+  <style>
+    :root {
+      --bg: #f6f7f4;
+      --surface: #ffffff;
+      --surface-alt: #eff2ee;
+      --ink: #111a16;
+      --ink-soft: #46554e;
+      --ink-muted: #697870;
+      --border: #dde3dd;
+      --border-strong: #c6d0c7;
+      --accent: #ad573c;
+      --accent-hover: #8a422c;
+      --accent-soft: #f9efeb;
+      --dark-bg: #101916;
+      --dark-surface: #182520;
+      --dark-border: #273932;
+      --demo-theme: #ad573c;
+      --radius-sm: 10px;
+      --radius: 16px;
+      --radius-lg: 22px;
+      --shadow-sm: 0 2px 8px rgba(17, 26, 22, 0.04);
+      --shadow: 0 10px 30px rgba(17, 26, 22, 0.07);
+      --shadow-lg: 0 22px 54px rgba(17, 26, 22, 0.14);
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 15px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; }
+    h1, h2, h3, h4, p { margin: 0; }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header / Nav */
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(246, 247, 244, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 16px;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      overflow: hidden;
+      padding: 2px;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink-soft);
+    }
+    .nav-links a:hover { color: var(--ink); }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 10px 18px;
+      border-radius: 11px;
+      border: 1px solid transparent;
+      transition: background 0.16s ease, border-color 0.16s ease, transform 0.1s ease;
+      white-space: nowrap;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      box-shadow: 0 4px 14px rgba(173, 87, 60, 0.22);
+    }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-outline {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--border-strong);
+    }
+    .btn-outline:hover { background: var(--surface-alt); }
+    .btn-white {
+      background: #ffffff;
+      color: var(--dark-bg);
+    }
+    .btn-white:hover { background: #eef3f0; }
+    .btn-lg {
+      padding: 14px 24px;
+      font-size: 15px;
+      border-radius: 13px;
+    }
+    .btn-sm { padding: 8px 14px; font-size: 13px; border-radius: 9px; }
+
+    /* Hero */
+    .hero {
+      padding: 64px 0 72px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+      gap: 48px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 14px;
+    }
+    .hero h1 {
+      font-size: clamp(32px, 4.6vw, 50px);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      color: var(--ink);
+    }
+    .hero-lead {
+      margin-top: 18px;
+      font-size: 16.5px;
+      line-height: 1.65;
+      color: var(--ink-soft);
+      max-width: 540px;
+    }
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 28px;
+    }
+    .hero-points {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      margin-top: 26px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink-soft);
+    }
+    .hero-points span {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .check-ic {
+      width: 18px;
+      height: 18px;
+      border-radius: 99px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    /* Interactive Demo Mockup in Hero */
+    .demo-stage {
+      background: var(--dark-bg);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      border: 1px solid var(--dark-border);
+      box-shadow: var(--shadow-lg);
+    }
+    .demo-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+    .demo-caption {
+      font-size: 12px;
+      font-weight: 600;
+      color: #b4c5bc;
+    }
+    .demo-swatches {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .demo-swatch {
+      width: 20px;
+      height: 20px;
+      border-radius: 99px;
+      border: 2px solid transparent;
+      padding: 0;
+      transition: transform 0.12s ease, border-color 0.12s ease;
+    }
+    .demo-swatch.active {
+      border-color: #fff;
+      transform: scale(1.12);
+    }
+    .mock-phone {
+      background: #f4f6f4;
+      border-radius: 18px;
+      overflow: hidden;
+      color: #131c18;
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+    .mock-banner {
+      background: var(--demo-theme);
+      color: #fff;
+      text-align: center;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 6px 10px;
+      transition: background 0.2s ease;
+    }
+    .mock-head {
+      background: #fff;
+      padding: 12px 14px;
+      border-bottom: 1px solid #e2e7e3;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .mock-logo {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: var(--demo-theme);
+      color: #fff;
+      font-weight: 800;
+      font-size: 13px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      transition: background 0.2s ease;
+    }
+    .mock-store-name { font-weight: 800; font-size: 14px; line-height: 1.2; }
+    .mock-store-tag { font-size: 11px; color: #64736b; }
+    .mock-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      padding: 12px;
+    }
+    .mock-prod {
+      background: #fff;
+      border: 1px solid #e2e7e3;
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .mock-thumb {
+      height: 76px;
+      display: grid;
+      place-items: center;
+      font-size: 28px;
+      position: relative;
+    }
+    .mock-badge {
+      position: absolute;
+      top: 6px;
+      left: 6px;
+      font-size: 9.5px;
+      font-weight: 700;
+      color: #fff;
+      padding: 2px 6px;
+      border-radius: 99px;
+      background: #16a34a;
+    }
+    .mock-badge.po { background: #d97706; }
+    .mock-pbody { padding: 8px 9px 9px; }
+    .mock-ptitle { font-size: 11.5px; font-weight: 700; line-height: 1.25; }
+    .mock-pprice {
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--demo-theme);
+      margin-top: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: color 0.2s ease;
+    }
+    .mock-plus {
+      width: 22px;
+      height: 22px;
+      border-radius: 99px;
+      border: none;
+      background: var(--demo-theme);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1;
+      display: grid;
+      place-items: center;
+      transition: background 0.2s ease;
+    }
+    .mock-voucher-bar {
+      margin: 0 12px 10px;
+      background: #fff;
+      border: 1px dashed #cbd5cf;
+      border-radius: 10px;
+      padding: 8px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 11.5px;
+    }
+    .mock-vbtn {
+      border: 1px solid var(--demo-theme);
+      background: transparent;
+      color: var(--demo-theme);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 99px;
+      white-space: nowrap;
+      transition: all 0.16s ease;
+    }
+    .mock-vbtn.active {
+      background: var(--demo-theme);
+      color: #fff;
+    }
+    .mock-cart {
+      margin: 0 12px 12px;
+      background: var(--demo-theme);
+      color: #fff;
+      border-radius: 11px;
+      padding: 9px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      font-weight: 700;
+      transition: background 0.2s ease;
+    }
+
+    /* Sections */
+    section.block {
+      padding: 72px 0;
+    }
+    section.block-alt {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .sec-head {
+      max-width: 640px;
+      margin: 0 auto 44px;
+      text-align: center;
+    }
+    .sec-head h2 {
+      font-size: clamp(26px, 3.4vw, 36px);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.18;
+      color: var(--ink);
+    }
+    .sec-head p {
+      margin-top: 12px;
+      font-size: 15.5px;
+      color: var(--ink-soft);
+    }
+
+    /* Comparison */
+    .compare-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .compare-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-sm);
+    }
+    .compare-card.win {
+      background: #fdf6f3;
+      border-color: #e4bfb3;
+    }
+    .compare-label {
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink-muted);
+      margin-bottom: 6px;
+    }
+    .compare-card.win .compare-label { color: var(--accent); }
+    .compare-card h3 {
+      font-size: 20px;
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+    .compare-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      font-size: 14.5px;
+      color: var(--ink-soft);
+    }
+    .compare-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .dot-x {
+      width: 19px;
+      height: 19px;
+      border-radius: 99px;
+      background: #fee2e2;
+      color: #b91c1c;
+      font-size: 12px;
+      font-weight: 800;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .dot-ok {
+      width: 19px;
+      height: 19px;
+      border-radius: 99px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 800;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    /* Features Grid */
+    .feat-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .feat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+    .feat-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: grid;
+      place-items: center;
+      margin-bottom: 14px;
+    }
+    .feat-card h3 {
+      font-size: 16.5px;
+      font-weight: 700;
+      margin-bottom: 7px;
+      color: var(--ink);
+    }
+    .feat-card p {
+      font-size: 14px;
+      color: var(--ink-soft);
+      line-height: 1.55;
+    }
+
+    /* Steps */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .step-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px 22px;
+    }
+    .step-num {
+      width: 34px;
+      height: 34px;
+      border-radius: 99px;
+      background: var(--ink);
+      color: #fff;
+      font-weight: 800;
+      font-size: 14px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 14px;
+    }
+    .step-card h3 { font-size: 17px; font-weight: 700; margin-bottom: 6px; }
+    .step-card p { font-size: 14px; color: var(--ink-soft); }
+
+    /* Use Cases */
+    .audience-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 30px;
+    }
+    .aud-item {
+      padding: 18px 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+    .aud-item strong { display: block; font-size: 15px; margin-bottom: 4px; }
+    .aud-item span { font-size: 13.5px; color: var(--ink-soft); }
+
+    /* Pricing */
+    .price-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+      max-width: 860px;
+      margin: 0 auto;
+      align-items: stretch;
+    }
+    .price-card {
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 32px 28px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-sm);
+    }
+    .price-card.featured {
+      background: var(--dark-bg);
+      color: #f4f7f5;
+      border-color: var(--dark-border);
+      box-shadow: var(--shadow-lg);
+    }
+    .price-tag {
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    .price-card.featured .price-tag { color: #f0b29e; }
+    .price-card h3 { font-size: 22px; font-weight: 800; }
+    .price-desc {
+      margin-top: 6px;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+    }
+    .price-card.featured .price-desc { color: #a7b9b0; }
+    .price-amount {
+      margin: 22px 0 6px;
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .price-now {
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1;
+    }
+    .price-strike {
+      font-size: 15px;
+      color: var(--ink-muted);
+      text-decoration: line-through;
+    }
+    .price-card.featured .price-strike { color: #9cb0a7; }
+    .price-note {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      margin-bottom: 22px;
+    }
+    .price-card.featured .price-note { color: #9cb0a7; }
+    .price-features {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      font-size: 14px;
+      flex: 1;
+    }
+    .price-features li {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+    }
+    .price-card.featured .dot-ok {
+      background: #e2876b;
+      color: #26100b;
+    }
+
+    /* FAQ */
+    .faq-list {
+      max-width: 760px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .faq-q {
+      width: 100%;
+      border: none;
+      background: transparent;
+      text-align: left;
+      padding: 18px 20px;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .faq-q:hover { background: var(--bg); }
+    .faq-plus {
+      font-size: 20px;
+      font-weight: 500;
+      color: var(--accent);
+      transition: transform 0.18s ease;
+      flex-shrink: 0;
+    }
+    .faq-item.open .faq-plus { transform: rotate(45deg); }
+    .faq-a {
+      display: none;
+      padding: 0 20px 18px;
+      font-size: 14px;
+      color: var(--ink-soft);
+      line-height: 1.65;
+    }
+    .faq-item.open .faq-a { display: block; }
+
+    /* Final CTA */
+    .final-cta {
+      padding: 64px 0 80px;
+    }
+    .cta-box {
+      background: var(--dark-bg);
+      color: #f4f7f5;
+      border-radius: 26px;
+      padding: 52px 32px;
+      text-align: center;
+      border: 1px solid var(--dark-border);
+      box-shadow: var(--shadow-lg);
+    }
+    .cta-box h2 {
+      font-size: clamp(26px, 3.6vw, 38px);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      max-width: 640px;
+      margin: 0 auto;
+      line-height: 1.18;
+    }
+    .cta-box p {
+      color: #b4c5bc;
+      max-width: 520px;
+      margin: 14px auto 28px;
+      font-size: 15.5px;
+    }
+
+    /* Footer */
+    .footer {
+      border-top: 1px solid var(--border);
+      padding: 26px 0 36px;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--dark-bg);
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: var(--shadow-lg);
+      display: none;
+      z-index: 60;
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 36px; }
+      .hero { padding: 40px 0 56px; }
+      .feat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .steps-grid, .audience-row { grid-template-columns: 1fr; }
+      .compare-grid, .price-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      .nav-links { display: none; }
+      .feat-grid { grid-template-columns: 1fr; }
+      section.block { padding: 54px 0; }
+      .cta-box { padding: 40px 20px; }
+      .price-card { padding: 26px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true"><img src="data:image/jpeg;base64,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" alt="Logo Dapur Alvi" style="width:100%;height:100%;object-fit:contain;border-radius:7px;" /></span>
+        <span id="navBrandName">Dapur Alvi</span>
+      </a>
+      <nav class="nav-links" aria-label="Menu utama">
+        <a href="#fitur">Fitur</a>
+        <a href="#cara-kerja">Cara Kerja</a>
+        <a href="#harga">Paket Harga</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="#harga" class="btn btn-primary btn-sm">Ambil Sekarang</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Produk Digital Jual Putus &bull; White-Label</span>
+          <h1>Punya Katalog Online Sendiri. Sekali Bayar, Tanpa Langganan.</h1>
+          <p class="hero-lead">
+            Cukup isi nama merk dagang, upload foto produk, dan atur harga lewat form sederhana. Dalam hitungan menit katalog online Anda langsung jadi—lengkap dengan keranjang belanja, kode promo, dan order otomatis ke WhatsApp.
+          </p>
+          <div class="hero-cta">
+            <a href="#harga" class="btn btn-primary btn-lg">Lihat Paket &amp; Harga</a>
+            <a href="#cara-kerja" class="btn btn-outline btn-lg">Cara Pakai (3 Langkah)</a>
+          </div>
+          <div class="hero-points">
+            <span><span class="check-ic">&#10003;</span> Tanpa coding &amp; tanpa server</span>
+            <span><span class="check-ic">&#10003;</span> Tanpa watermark merk lain</span>
+            <span><span class="check-ic">&#10003;</span> File milik Anda selamanya</span>
+          </div>
+        </div>
+
+        <!-- Interactive Live Preview Card -->
+        <div class="demo-stage" aria-label="Simulasi katalog hasil ekspor">
+          <div class="demo-top">
+            <span class="demo-caption">Coba ganti warna tema &amp; tes voucher:</span>
+            <div class="demo-swatches" id="demoSwatches">
+              <button class="demo-swatch active" type="button" data-color="#ad573c" style="background:#ad573c;" aria-label="Warna Dapur Alvi"></button>
+              <button class="demo-swatch" type="button" data-color="#c2410c" style="background:#c2410c;" aria-label="Warna Terakota"></button>
+              <button class="demo-swatch" type="button" data-color="#1d4ed8" style="background:#1d4ed8;" aria-label="Warna Biru"></button>
+              <button class="demo-swatch" type="button" data-color="#1e293b" style="background:#1e293b;" aria-label="Warna Monokrom"></button>
+            </div>
+          </div>
+
+          <div class="mock-phone">
+            <div class="mock-banner">Pre-Order dibuka! Pakai kode ALVI10 diskon 10%.</div>
+            <div class="mock-head">
+              <div class="mock-logo" style="background:#fff;border:1px solid #e2e7e3;padding:2px;overflow:hidden;"><img src="data:image/jpeg;base64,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" alt="Logo Dapur Alvi" style="width:100%;height:100%;object-fit:contain;border-radius:7px;" /></div>
+              <div>
+                <div class="mock-store-name">Dapur Alvi</div>
+                <div class="mock-store-tag">Kreasi Ragam Rasa &bull; 08.00–20.00</div>
+              </div>
+            </div>
+            <div class="mock-grid">
+              <div class="mock-prod">
+                <div class="mock-thumb" style="background:#dcfce7;">
+                  <span class="mock-badge">Terlaris</span>&#129375;
+                </div>
+                <div class="mock-pbody">
+                  <div class="mock-ptitle">Risol Ragout Ayam (Isi 10)</div>
+                  <div class="mock-pprice">
+                    <span>Rp 35.000</span>
+                    <button type="button" class="mock-plus" data-add="35000" aria-label="Tambah Risol">+</button>
+                  </div>
+                </div>
+              </div>
+              <div class="mock-prod">
+                <div class="mock-thumb" style="background:#fef3c7;">
+                  <span class="mock-badge po">Pre-Order</span>&#127821;
+                </div>
+                <div class="mock-pbody">
+                  <div class="mock-ptitle">Nastar Butter Wijsman</div>
+                  <div class="mock-pprice">
+                    <span>Rp 85.000</span>
+                    <button type="button" class="mock-plus" data-add="85000" aria-label="Tambah Nastar">+</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mock-voucher-bar">
+              <span id="mockVStatus">Pakai voucher <strong>ALVI10</strong> (-10%)</span>
+              <button type="button" id="mockVBtn" class="mock-vbtn">Pakai</button>
+            </div>
+            <div class="mock-cart">
+              <span id="mockCartQty">1 item di keranjang</span>
+              <span id="mockCartTotal">Rp 35.000 &rarr; WA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Problem vs Solution -->
+    <section class="block block-alt">
+      <div class="container">
+        <div class="sec-head">
+          <h2>Kenapa UMKM &amp; Freelancer Memilih Jual Putus?</h2>
+          <p>Hemat biaya operasional tahunan sekaligus punya kendali penuh atas tampilan dan data toko Anda.</p>
+        </div>
+        <div class="compare-grid">
+          <div class="compare-card">
+            <div class="compare-label">Cara Lama</div>
+            <h3>Platform Langganan / Jasa Custom</h3>
+            <ul class="compare-list">
+              <li><span class="dot-x">&times;</span><span>Biaya langganan Rp100rb–Rp300rb setiap bulan terus berjalan</span></li>
+              <li><span class="dot-x">&times;</span><span>Harga jasa bikin website toko custom sering mulai jutaan rupiah</span></li>
+              <li><span class="dot-x">&times;</span><span>Menempel watermark atau domain milik penyedia platform</span></li>
+              <li><span class="dot-x">&times;</span><span>Begitu berhenti bayar, katalog langsung mati atau terkunci</span></li>
+            </ul>
+          </div>
+          <div class="compare-card win">
+            <div class="compare-label">Dengan <span class="jsBrand">Dapur Alvi</span></div>
+            <h3>Sekali Beli, Bebas Dipakai Selamanya</h3>
+            <ul class="compare-list">
+              <li><span class="dot-ok">&#10003;</span><span>Bayar sekali di awal, tanpa tagihan bulanan atau perpanjangan</span></li>
+              <li><span class="dot-ok">&#10003;</span><span>Tidak butuh server, database, atau skill coding sama sekali</span></li>
+              <li><span class="dot-ok">&#10003;</span><span>100% <em>white-label</em> atas nama merk dagang toko Anda sendiri</span></li>
+              <li><span class="dot-ok">&#10003;</span><span>Bisa menyimpan banyak proyek toko dan ekspor file <code>.html</code> kapan saja</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="fitur" class="block">
+      <div class="container">
+        <div class="sec-head">
+          <h2>Fitur Lengkap Siap Pakai Jualan</h2>
+          <p>Semua kebutuhan katalog modern UMKM sudah terpasang rapi dalam 1 file aplikasi ringan.</p>
+        </div>
+        <div class="feat-grid">
+          <article class="feat-card">
+            <div class="feat-icon" aria-hidden="true">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>
+            </div>
+            <h3>Builder Form &amp; Multi-Proyek</h3>
+            <p>Input nama toko, logo, jam buka, info ongkir, pembayaran, dan banner pengumuman lewat form yang rapi. Simpan banyak proyek toko dalam satu tempat.</p>
+          </article>
+          <article class="feat-card">
+            <div class="feat-icon" aria-hidden="true">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+            </div>
+            <h3>Keranjang &amp; Checkout WhatsApp</h3>
+            <p>Pembeli bisa cari produk, filter kategori, pilih varian &amp; selisih harga, tulis catatan item, pilih Antar/Pick-up, lalu kirim format pesanan rapi ke WA.</p>
+          </article>
+          <article class="feat-card">
+            <div class="feat-icon" aria-hidden="true">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg>
+            </div>
+            <h3>Kode Promo &amp; Voucher</h3>
+            <p>Buat diskon persentase (%) atau potongan rupiah (Rp) dengan syarat minimum belanja, batas maksimal diskon, serta opsi tampil publik atau kode rahasia.</p>
+          </article>
+          <article class="feat-card">
+            <div class="feat-icon" aria-hidden="true">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+            </div>
+            <h3>Kompres Foto &amp; Impor CSV</h3>
+            <p>Foto yang diunggah otomatis dikompres agar file katalog tetap ringan dibuka di HP. Punya banyak produk? Impor massal langsung dari Excel/CSV.</p>
+          </article>
+          <article class="feat-card">
+            <div class="feat-icon" aria-hidden="true">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path></svg>
+            </div>
+            <h3>Tema Warna, Layout &amp; Dark Mode</h3>
+            <p>8 pilihan warna preset plus warna kustom, 3 tata letak (Grid 2 Kolom, List Menu, Grid Kompak), serta dukungan Mode Gelap untuk brand premium.</p>
+          </article>
+          <article class="feat-card">
+            <div class="feat-icon" aria-hidden="true">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            </div>
+            <h3>Ekspor <code>.html</code>, PDF A4 &amp; Backup</h3>
+            <p>Unduh katalog online mandiri, cetak brosur/daftar menu siap <strong>Save as PDF (A4)</strong>, serta cadangkan &amp; pulihkan proyek (<code>.json</code>) kapan saja.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="cara-kerja" class="block block-alt">
+      <div class="container">
+        <div class="sec-head">
+          <h2>Cara Pakai Sangat Sederhana</h2>
+          <p>Tidak perlu menginstal software rumit. Cukup buka file di browser laptop atau HP Anda.</p>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h3>Isi Merk Dagang &amp; Produk</h3>
+            <p>Masukkan nama toko, nomor WhatsApp, logo, dan daftar produk (bisa satu per satu atau lewat impor CSV sekaligus).</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h3>Atur Tema &amp; Kode Promo</h3>
+            <p>Pilih warna sesuai identitas brand, tata letak katalog, dan tambahkan voucher diskon jika sedang mengadakan promo.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h3>Unduh <code>.html</code> &amp; Bagikan</h3>
+            <p>Klik <strong>Unduh Katalog (.html)</strong>. Kirim langsung ke pelanggan atau unggah gratis ke Netlify Drop / GitHub Pages untuk mendapat link online.</p>
+          </div>
+        </div>
+
+        <div class="audience-row">
+          <div class="aud-item">
+            <strong>Kuliner, Frozen Food &amp; Kafe</strong>
+            <span>Atur varian level pedas, ukuran porsi, label Pre-Order/Habis, dan opsi Pick-up atau Antar.</span>
+          </div>
+          <div class="aud-item">
+            <strong>Fashion, Hampers &amp; Skincare</strong>
+            <span>Tampilkan foto produk rapi, harga promo coret otomatis, serta link opsional ke Shopee/Tokopedia.</span>
+          </div>
+          <div class="aud-item">
+            <strong>Freelancer &amp; Jasa Digital</strong>
+            <span>Terima pesanan "jasa terima beres" pembuatan katalog UMKM dengan harga jauh lebih menguntungkan.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="harga" class="block">
+      <div class="container">
+        <div class="sec-head">
+          <h2>Pilih Paket Jual Putus</h2>
+          <p>Sekali bayar di awal, file langsung dikirim dan bebas Anda gunakan selamanya tanpa biaya bulanan.</p>
+        </div>
+
+        <div class="price-grid">
+          <!-- Tier 1 -->
+          <div class="price-card">
+            <div class="price-tag">Untuk Pemilik Usaha</div>
+            <h3>Paket Mandiri (UMKM)</h3>
+            <p class="price-desc">Cocok untuk Anda yang ingin membuat dan mengelola katalog toko sendiri.</p>
+            <div class="price-amount">
+              <span class="price-now" id="priceBasicNow">Rp 149.000</span>
+              <span class="price-strike" id="priceBasicOld">Rp 299.000</span>
+            </div>
+            <div class="price-note">Sekali bayar &bull; tanpa biaya bulanan</div>
+            <ul class="price-features">
+              <li><span class="dot-ok">&#10003;</span><span>File builder offline <strong>katalog-wa-builder.html</strong></span></li>
+              <li><span class="dot-ok">&#10003;</span><span>Template Excel/CSV impor produk massal</span></li>
+              <li><span class="dot-ok">&#10003;</span><span>Fitur keranjang WA, varian, promo/voucher, dark mode &amp; cetak PDF A4</span></li>
+              <li><span class="dot-ok">&#10003;</span><span>Panduan lengkap cara online-kan katalog secara gratis</span></li>
+              <li><span class="dot-ok">&#10003;</span><span>100% tanpa watermark (merk dagang Anda sendiri)</span></li>
+            </ul>
+            <button type="button" id="buyBasicBtn" class="btn btn-outline btn-lg">Pesan Paket Mandiri</button>
+          </div>
+
+          <!-- Tier 2 -->
+          <div class="price-card featured">
+            <div class="price-tag">Paling Populer &bull; Peluang Cuan</div>
+            <h3>Paket Agensi / Jasa</h3>
+            <p class="price-desc">Bebas pakai untuk melayani banyak klien jasa pembuatan katalog terima beres.</p>
+            <div class="price-amount">
+              <span class="price-now" id="priceAgencyNow">Rp 299.000</span>
+              <span class="price-strike" id="priceAgencyOld">Rp 599.000</span>
+            </div>
+            <div class="price-note">Sekali bayar &bull; hak pakai komersial untuk klien</div>
+            <ul class="price-features">
+              <li><span class="dot-ok">&#10003;</span><span>Semua isi <strong>Paket Mandiri (UMKM)</strong></span></li>
+              <li><span class="dot-ok">&#10003;</span><span>Bebas kelola proyek &amp; ekspor katalog untuk banyak klien</span></li>
+              <li><span class="dot-ok">&#10003;</span><span>Bonus file <strong>Landing Page promosi</strong> ini untuk jualan</span></li>
+              <li><span class="dot-ok">&#10003;</span><span>Bebas ganti nama brand &amp; footer kredit agensi Anda</span></li>
+              <li><span class="dot-ok">&#10003;</span><span>Cukup 1–2 klien jasa saja sudah balik modal</span></li>
+            </ul>
+            <button type="button" id="buyAgencyBtn" class="btn btn-white btn-lg">Pesan Paket Agensi</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="block block-alt">
+      <div class="container">
+        <div class="sec-head">
+          <h2>Pertanyaan yang Sering Ditanyakan</h2>
+          <p>Jawaban singkat sebelum Anda mulai memakai <span class="jsBrand">Dapur Alvi</span>.</p>
+        </div>
+        <div class="faq-list" id="faqList">
+          <div class="faq-item open">
+            <button class="faq-q" type="button">
+              <span>Apakah benar sekali bayar, tidak ada biaya bulanan?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-a">Benar. Aplikasi builder dan file katalog hasil ekspor berjalan 100% di browser tanpa server berbayar. Anda tidak perlu membayar biaya langganan bulanan atau perpanjangan lisensi.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button">
+              <span>Apakah harus bisa coding atau wajib pakai laptop?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-a">Tidak perlu bisa coding sama sekali. Anda cukup mengisi form nama toko, nomor WA, dan produk. Aplikasi juga sudah responsif sehingga nyaman dibuka melalui browser laptop maupun smartphone.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button">
+              <span>Bagaimana cara agar katalog punya link online (https://...)?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-a">Cukup ubah nama file hasil unduhan menjadi <code>index.html</code> lalu unggah ke layanan hosting statis gratis seperti Netlify Drop, Cloudflare Pages, atau GitHub Pages. Panduan langkah demi langkah sudah termasuk dalam paket.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button">
+              <span>Apakah katalog hasil jadinya ada watermark?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-a">Tidak. Secara default katalog 100% bersih tanpa watermark. Jika diinginkan, Anda justru bisa menuliskan nama brand/agensi sendiri beserta link di kolom footer.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button">
+              <span>Apakah data produk aman kalau saya ganti HP atau laptop?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-a">Aman. Tersedia fitur <strong>Backup (.json)</strong> yang menyimpan seluruh info toko, tema, produk, foto, dan kode promo dalam 1 file. Tinggal pulihkan kapan saja di perangkat baru.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+      <div class="container">
+        <div class="cta-box">
+          <h2>Siap Punya Katalog Online Profesional Atas Nama Brand Anda Sendiri?</h2>
+          <p>Miliki paket jual putus hari ini, isi produk dalam hitungan menit, dan terima pesanan rapi langsung di WhatsApp.</p>
+          <a href="#harga" class="btn btn-white btn-lg">Ambil Paket Sekarang &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>&copy; <span id="yearNow">2026</span> <strong class="jsBrand">Dapur Alvi</strong>. Seluruh hak cipta dilindungi.</div>
+      <div>Sekali bayar &bull; Tanpa langganan &bull; Siap pakai offline</div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* =====================================================================
+       * KONFIGURASI PENJUAL — Cukup edit bagian ini sesuai brand & kontak Anda
+       * ===================================================================== */
+      const CONFIG = {
+        brandName: 'Dapur Alvi',
+        whatsappNumber: '6281234567890', // Format internasional tanpa + (misal 6281234567890)
+        // Kosongkan checkoutUrl jika ingin langsung diarahkan ke WhatsApp Anda
+        checkoutUrlBasic: '',  // Contoh: 'https://lynk.id/tokoanda/katalog-mandiri'
+        checkoutUrlAgency: '', // Contoh: 'https://lynk.id/tokoanda/katalog-agensi'
+        priceBasicNow: 'Rp 149.000',
+        priceBasicOld: 'Rp 299.000',
+        priceAgencyNow: 'Rp 299.000',
+        priceAgencyOld: 'Rp 599.000'
+      };
+
+      /* ---------------- Sync Brand & Prices ---------------- */
+      document.title = CONFIG.brandName + ' — Builder Katalog Online & Checkout WhatsApp';
+      document.getElementById('navBrandName').textContent = CONFIG.brandName;
+      document.querySelectorAll('.jsBrand').forEach(el => { el.textContent = CONFIG.brandName; });
+      document.getElementById('priceBasicNow').textContent = CONFIG.priceBasicNow;
+      document.getElementById('priceBasicOld').textContent = CONFIG.priceBasicOld;
+      document.getElementById('priceAgencyNow').textContent = CONFIG.priceAgencyNow;
+      document.getElementById('priceAgencyOld').textContent = CONFIG.priceAgencyOld;
+      document.getElementById('yearNow').textContent = new Date().getFullYear();
+
+      const toastEl = document.getElementById('toast');
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.style.display = 'block';
+        clearTimeout(toastEl._t);
+        toastEl._t = setTimeout(() => { toastEl.style.display = 'none'; }, 2400);
+      }
+
+      /* ---------------- Checkout Buttons ---------------- */
+      function openOrder(planLabel, priceText, customUrl) {
+        if (customUrl && /^https?:\/\//i.test(customUrl)) {
+          window.open(customUrl, '_blank', 'noopener,noreferrer');
+          return;
+        }
+        const digits = String(CONFIG.whatsappNumber || '').replace(/\D+/g, '');
+        if (!digits || digits === '6281234567890') {
+          showToast('Edit nomor WhatsApp Anda di CONFIG pada file HTML ini.');
+        }
+        const msg = 'Halo, saya tertarik membeli ' + CONFIG.brandName + ' — ' + planLabel + ' (' + priceText + ', sekali bayar). Mohon info cara pemesanannya.';
+        window.open('https://wa.me/' + digits + '?text=' + encodeURIComponent(msg), '_blank', 'noopener,noreferrer');
+      }
+
+      document.getElementById('buyBasicBtn').addEventListener('click', () => {
+        openOrder('Paket Mandiri (UMKM)', CONFIG.priceBasicNow, CONFIG.checkoutUrlBasic);
+      });
+      document.getElementById('buyAgencyBtn').addEventListener('click', () => {
+        openOrder('Paket Agensi / Jasa', CONFIG.priceAgencyNow, CONFIG.checkoutUrlAgency);
+      });
+
+      /* ---------------- Hero Interactive Demo ---------------- */
+      let demoQty = 1;
+      let demoSub = 35000;
+      let demoVoucher = false;
+
+      function rp(n) {
+        return 'Rp ' + Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+      }
+
+      function renderDemoCart() {
+        const disc = demoVoucher ? Math.round(demoSub * 0.1) : 0;
+        const total = Math.max(0, demoSub - disc);
+        document.getElementById('mockCartQty').textContent = demoQty + ' item di keranjang';
+        document.getElementById('mockCartTotal').textContent = rp(total) + ' \u2192 WA';
+        const vStatus = document.getElementById('mockVStatus');
+        const vBtn = document.getElementById('mockVBtn');
+        if (demoVoucher) {
+          vStatus.innerHTML = '<strong>ALVI10</strong> aktif (hemat ' + rp(disc) + ')';
+          vBtn.textContent = 'Hapus';
+          vBtn.classList.add('active');
+        } else {
+          vStatus.innerHTML = 'Pakai voucher <strong>ALVI10</strong> (-10%)';
+          vBtn.textContent = 'Pakai';
+          vBtn.classList.remove('active');
+        }
+      }
+
+      document.querySelectorAll('#demoSwatches .demo-swatch').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#demoSwatches .demo-swatch').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          document.documentElement.style.setProperty('--demo-theme', btn.getAttribute('data-color'));
+        });
+      });
+
+      document.querySelectorAll('[data-add]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          demoQty += 1;
+          demoSub += Number(btn.getAttribute('data-add'));
+          renderDemoCart();
+        });
+      });
+
+      document.getElementById('mockVBtn').addEventListener('click', () => {
+        demoVoucher = !demoVoucher;
+        renderDemoCart();
+      });
+
+      /* ---------------- FAQ Accordion ---------------- */
+      document.querySelectorAll('.faq-item .faq-q').forEach(btn => {
+        const parentItem = btn.closest('.faq-item');
+        btn.setAttribute('aria-expanded', parentItem.classList.contains('open') ? 'true' : 'false');
+        btn.addEventListener('click', () => {
+          const item = btn.closest('.faq-item');
+          const willOpen = !item.classList.contains('open');
+          document.querySelectorAll('.faq-item').forEach(x => {
+            x.classList.remove('open');
+            const b = x.querySelector('.faq-q');
+            if (b) b.setAttribute('aria-expanded', 'false');
+          });
+          if (willOpen) {
+            item.classList.add('open');
+            btn.setAttribute('aria-expanded', 'true');
+          }
+        });
+      });
+
+      renderDemoCart();
+    })();
+  </script>
+</body>
+</html>
