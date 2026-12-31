@@ -1,8 +1,9 @@
-# Dapur Alvi — Halaman Promosi
+# Dapur Alvi — Katalog Online Terima Beres
 
-Halaman promosi resmi **Dapur Alvi** (*Kreasi Ragam Rasa*) — builder katalog online tanpa coding dengan keranjang belanja, kode promo/voucher, cetak PDF A4, dan checkout WhatsApp.
+Halaman promosi publik resmi **Dapur Alvi** (*Kreasi Ragam Rasa*) untuk layanan **Katalog Online Terima Beres** (**Rp 97.000**, sekali bayar tanpa langganan).
 
-- `index.html` — Landing page promosi (edit nomor WA, harga, dan link checkout di bagian `const CONFIG = { ... }`).
+- **Live:** https://mieayamjamuroei-rgb.github.io/dapur-alvi-web/
+- `index.html` — Landing page promosi + **Form Kirim Data Toko** langsung ke WhatsApp (`0817153163`).
 - `logo-dapur-alvi.jpg` — Logo resmi Dapur Alvi.
 
-> File produk berbayar (builder & paket ZIP) disimpan terpisah di repository **private** agar aman.
+> File kerja internal (builder, SOP, template CSV) disimpan terpisah di repository **private**.
